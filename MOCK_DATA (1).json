@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Spaghetti Carbonara",
+    "ingredients": ["spaghetti", "eggs", "parmesan cheese", "bacon", "black pepper", "salt"],
+    "instructions": "Boil pasta. Cook bacon. Mix eggs and cheese. Combine everything and season.",
+    "time": "25 minutes"
+  },
+  {
+    "title": "Chicken Curry",
+    "ingredients": ["chicken", "onion", "tomato", "garlic", "ginger", "spices", "oil"],
+    "instructions": "Saute onion, garlic, and ginger. Add chicken and spices. Cook with tomato until done.",
+    "time": "40 minutes"
+  },
+  {
+    "title": "Vegetable Fried Rice",
+    "ingredients": ["rice", "carrot", "peas", "beans", "soy sauce", "garlic", "oil"],
+    "instructions": "Cook rice. Stir-fry vegetables. Add rice and soy sauce. Mix well.",
+    "time": "20 minutes"
+  },
+  {
+    "title": "Pancakes",
+    "ingredients": ["flour", "milk", "egg", "sugar", "baking powder", "butter"],
+    "instructions": "Mix ingredients. Pour batter on pan. Cook both sides until golden.",
+    "time": "15 minutes"
+  },
+  {
+    "title": "Grilled Cheese Sandwich",
+    "ingredients": ["bread", "cheese", "butter"],
+    "instructions": "Butter bread. Place cheese between slices. Grill until golden brown.",
+    "time": "10 minutes"
+  },
+  {
+    "title": "Omelette",
+    "ingredients": ["eggs", "salt", "pepper", "onion", "tomato", "oil"],
+    "instructions": "Beat eggs. Add chopped vegetables. Cook in pan until set.",
+    "time": "10 minutes"
+  },
+  {
+    "title": "Beef Stir Fry",
+    "ingredients": ["beef", "bell peppers", "soy sauce", "garlic", "onion", "oil"],
+    "instructions": "Cook beef. Add vegetables and sauce. Stir-fry until cooked.",
+    "time": "30 minutes"
+  },
+  {
+    "title": "Fruit Salad",
+    "ingredients": ["apple", "banana", "orange", "grapes", "honey", "lemon juice"],
+    "instructions": "Chop fruits. Mix with honey and lemon juice. Serve fresh.",
+    "time": "10 minutes"
+  },
+  {
+    "title": "Tomato Soup",
+    "ingredients": ["tomatoes", "onion", "garlic", "cream", "salt", "pepper"],
+    "instructions": "Cook tomatoes with onion and garlic. Blend and simmer. Add cream.",
+    "time": "25 minutes"
+  },
+  {
+    "title": "Mashed Potatoes",
+    "ingredients": ["potatoes", "butter", "milk", "salt", "pepper"],
+    "instructions": "Boil potatoes. Mash with butter and milk. Season to taste.",
+    "time": "20 minutes"
+  }
+]
